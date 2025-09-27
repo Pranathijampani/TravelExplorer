@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌍 Travel Explorer</h1>
+    <p class="tagline">Search any city to explore images & weather</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Enter city name..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="results">
+      <div class="weather-section">
+        <h2>🌦️ Weather</h2>
+        <div id="weatherResults"></div>
+      </div>
+
+      <div class="image-section">
+        <h2>📸 Photos</h2>
+        <div id="imageResults" class="image-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
